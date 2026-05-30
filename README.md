@@ -24,3 +24,5 @@
 - **Nghiên cứu người dùng:** Khảo sát 36 người dùng qua Google Form để xây dựng Persona, User Scenario và User Journey.
 - **Wireframe & Prototype:** Thiết kế luồng màn hình chi tiết và nguyên mẫu tương tác trên Figma (mô phỏng trên màn hình iPhone 13 mini).
 - **Usability Testing:** Kiểm thử thực tế với 5 người dùng đại diện để đánh giá, từ đó đưa ra các đề xuất cải tiến luồng Onboarding, Flashcards và hệ thống Gamification.
+### Tác giả 
+**Hồ Vũ Tường Vy** 
