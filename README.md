@@ -10,6 +10,7 @@
 - Trực quan hóa tiến độ học tập để duy trì thói quen và động lực cho người dùng.
 ### Các tính năng chính (Theo User Flow)
 - **Onboarding & Khảo sát:** Khảo sát đầu vào nhanh chóng để cá nhân hóa lộ trình học và thiết lập mục tiêu hàng ngày.
+  
 - **Lộ trình trực quan:** Trình bày bài học dạng bản đồ trò chơi hóa, chia cấp độ rõ ràng.
 - **Học Ngữ pháp & Trắc nghiệm:** Bài học siêu ngắn kết hợp làm quiz, có đồng hồ đếm ngược và cửa sổ giải thích lỗi sai ngay lập tức.
 - **Thư viện Flashcards:** Ôn tập từ vựng nhanh qua hình thức lật thẻ, ghép thẻ và dịch câu.
